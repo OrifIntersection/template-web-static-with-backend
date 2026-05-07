@@ -49,7 +49,7 @@ header.appendChild(helloWorld);
 document.body.appendChild(header);
 `;
 
-const backJs = `import { express } from "express";
+const backJs = `import express from "express";
 const app = express();
 app.get('/', (req, res) => {
     res.send('Hello World')
